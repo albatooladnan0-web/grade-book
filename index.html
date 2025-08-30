@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>دفتر الدرجات</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📚 دفتر الدرجات</h1>
+
+    <div class="form">
+      <h2>ادخال بيانات الطلاب</h2>
+      <input type="text" id="studentName" placeholder="اسم الطالب">
+      <input type="number" id="studentGrade" placeholder="الدرجة" min="0" max="100">
+      <button id="addBtn">➕ إضافة</button>
+      <button id="resetBtn">🔄 إعادة تعيين</button>
+      <button id="exportBtn">📤 تصدير إلى Excel</button>
+    </div>
+
+    <div class="results">
+      <h2>📋 قائمة الطلاب</h2>
+      <table id="gradeTable">
+        <thead>
+          <tr>
+            <th>اسم الطالب</th>
+            <th>الدرجة</th>
+          </tr>
+        </thead>
+        <tbody id="gradeList"></tbody>
+      </table>
+      <p id="averageDisplay">📊 المتوسط: 0</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
